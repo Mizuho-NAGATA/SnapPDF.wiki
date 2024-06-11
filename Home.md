@@ -1,2 +1,2 @@
 Welcome to the SnapPDF wiki!
-![SnapPDF demo](https://github.com/Mizuho-NAGATA/SnapPDF/assets/139824384/2d013411-79e9-4132-86f2-9323bcfb9657)
+![SnapPDF demo video](https://github.com/Mizuho-NAGATA/SnapPDF/blob/main/SnapPDF%20demo%20video.gif?raw=true)
